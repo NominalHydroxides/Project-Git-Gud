@@ -3,3 +3,14 @@
 See on minu GitHubi harjutusprojekt.
 
 Selle muudatuse tegin GitHub.com-is.
+
+## Projekti eesmärk
+See projekt hindab mu praegust oskust GitHubi kasutamises.
+
+## Kasutamine
+1. Klooni see hoidla oma arvutisse.
+2. Sisesta vajalik info või vali sobiv tegevus.
+3. Vaata tulemust ja salvesta muudatus.
+
+## Piirangud
+See projekt ei tõenda minu oskust kasutada git käske terminalis.
