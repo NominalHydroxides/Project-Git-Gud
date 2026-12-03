@@ -11,3 +11,6 @@ See projekt hindab mu praegust oskust GitHubi kasutamises.
 1. Ava projekti fail või veebileht.
 2. Sisesta vajalik info või vali sobiv tegevus.
 3. Vaata tulemust ja salvesta muudatus.
+
+## Piirangud
+See projekt ei tõenda minu oskust kasutada git käske terminalis.
