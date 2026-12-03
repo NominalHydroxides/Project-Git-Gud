@@ -8,7 +8,7 @@ Selle muudatuse tegin GitHub.com-is.
 See projekt hindab mu praegust oskust GitHubi kasutamises.
 
 ## Kasutamine
-1. Ava projekti fail või veebileht.
+1. Klooni see hoidla oma arvutisse.
 2. Sisesta vajalik info või vali sobiv tegevus.
 3. Vaata tulemust ja salvesta muudatus.
 
